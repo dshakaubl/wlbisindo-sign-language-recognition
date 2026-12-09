@@ -1,0 +1,18 @@
+{
+  "id": "<your-kaggle-username>/parallel-test",
+  "title": "parallel-test",
+  "code_file": "parallel_test.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "<your-kaggle-username>/wlbisindo-si-data",
+    "<your-kaggle-username>/wlbisindo-si-code"
+  ],
+  "kernel_sources": [],
+  "competition_sources": []
+}

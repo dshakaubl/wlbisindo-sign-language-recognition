@@ -1,0 +1,103 @@
+# ==============================================================================
+# .gitignore for wlbisindo-sign-language-recognition
+# Excludes datasets, videos/images of signers, large keypoint CSVs/arrays,
+# model weights, paper/latex sources, credentials, caches, and files > 50 MB.
+# ==============================================================================
+
+# Python & environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+*secret*
+
+# Paper / LaTeX sources (not distributed in this code repository)
+paper/
+paper/latex/
+
+# Datasets (raw videos, resized videos, keypoints, large CSVs)
+data/*
+dataset/
+datasets/
+!data/mmaction_ann/
+!data/mmaction_ann/**
+!data/csv_ssf/
+!data/csv_ssf/thresholds.json
+!data/csv_ssf/filter_stats.json
+data/csv_ssf/*.csv
+data/csv_ssf/**/*.csv
+data/raw_videos/
+data/videos_256/
+data/keypoints/
+data/csv/
+data/csv_ablation/
+
+# Media, frames, and binary data arrays
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.gif
+*.jpg
+*.jpeg
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.keras
+*.onnx
+*.bin
+*.safetensors
+*.tflite
+
+# Training artifacts, logs, tables, figures, overlays, and signer frame images
+results/
+work_dirs/
+logs/
+scratch/
+
+# Kaggle dataset staging folders
+kaggle/wlbisindo-si-data/*
+!kaggle/wlbisindo-si-data/dataset-metadata.json
+kaggle/wlbisindo-si-data-ssf/*
+!kaggle/wlbisindo-si-data-ssf/dataset-metadata.json
+kaggle/wlbisindo-si-code/*
+!kaggle/wlbisindo-si-code/dataset-metadata.json
+
+# External third-party repositories (cloned separately per README)
+mmaction2/
+third_party/
+
+# Temporary / OS files
+COMMIT
+server_pkg*.zip
+mvit_val_dumps.zip
+.DS_Store
+Thumbs.db

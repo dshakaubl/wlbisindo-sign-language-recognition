@@ -1,0 +1,12 @@
+{
+  "dataset_name": "wlbisindo-si-data-ssf",
+  "dataset_id": "<your-kaggle-username>/wlbisindo-si-data-ssf",
+  "privacy": "private",
+  "dir_mode": "zip",
+  "total_files": 45,
+  "uncompressed_bytes": 1751929515,
+  "uncompressed_mb": 1670.77,
+  "zip_bytes": 257601623,
+  "zip_mb": 245.67,
+  "compression_ratio": 85.3
+}

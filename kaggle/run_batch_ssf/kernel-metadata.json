@@ -1,0 +1,18 @@
+{
+  "id": "<your-kaggle-username>/run-batch-ssf",
+  "title": "run-batch-ssf",
+  "code_file": "run_batch.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "docker_image_pinning_type": "original",
+  "dataset_sources": [
+    "<your-kaggle-username>/wlbisindo-si-data-ssf",
+    "<your-kaggle-username>/wlbisindo-si-code"
+  ],
+  "kernel_sources": [],
+  "competition_sources": []
+}

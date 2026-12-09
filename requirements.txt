@@ -1,0 +1,21 @@
+# Core scientific & evaluation dependencies
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+
+# Deep learning (pose models: SPOTER & Siformer)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Keypoint extraction & video processing
+opencv-python>=4.8.0,<5.0.0
+mediapipe==0.10.14
+
+# Optional: video verification for MViTv2-S pipeline (see docs/server_runbook.md for MMAction2 stack)
+# decord==0.6.0
+# av>=10.0.0
+
+# Optional: Kaggle CLI helper scripts
+# kaggle>=1.8
